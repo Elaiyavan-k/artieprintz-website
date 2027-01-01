@@ -1,6 +1,6 @@
 // Single source of truth for the public URL and business details used in SEO tags.
 // To use another domain, change it here, or set VITE_SITE_URL in Vercel (no trailing slash) and redeploy.
-export const SITE_URL = (import.meta.env.VITE_SITE_URL || 'https://artieprintz.shop').replace(/\/+$/, '');
+export const SITE_URL = (import.meta.env.VITE_SITE_URL || 'https://www.artieprintz.shop').replace(/\/+$/, '');
 export const SITE_NAME = 'ARTiE PRINTz';
 export const DEFAULT_OG_IMAGE = '/og/default.jpg';
 export const INSTAGRAM_URL = 'https://instagram.com/artieprintz.shop';
